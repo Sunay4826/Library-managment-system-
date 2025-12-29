@@ -1,0 +1,20 @@
+{
+  "name": "crud-library-app",
+  "version": "1.0.0",
+  "description": "Full-stack CRUD application for Student, Book, and Library management",
+  "main": "server/index.js",
+  "scripts": {
+    "install-all": "npm install && cd client && npm install",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "start": "cd server && npm start"
+  },
+  "keywords": ["crud", "react", "express", "postgresql"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
